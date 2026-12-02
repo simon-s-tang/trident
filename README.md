@@ -9,7 +9,9 @@ quantifies three layers of transcript regulation:
 | Alternative splicing | rMATS | per-sample PSI and read counts for SE, MXE, A3SS, A5SS and RI events |
 | Alternative polyadenylation (3′ UTR isoforms) | kallisto, apatools | per-sample proximal/distal isoform counts and PUD/RUD/DUD |
 
-![Pipeline DAG](images/rulegraph.png)
+![Pipeline DAG](images/trident_slitherflow_dag.svg)
+Made with Slitherflow: 
+Martinez, M. (2026). *slitherFlow: subway maps for Snakemake pipelines* (Version 1.1.0) [Computer software]. https://github.com/mikemartinez99/slitherFlow
 
 ## Quick start
 
