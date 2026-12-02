@@ -161,9 +161,13 @@ snakemake --configfile .test/config/config.yaml --directory .test --cores 4
 
 ## Citations
 
-To cite this pipeline, please cite the following publication:
+If you use TRIDENT, please cite:
 
-"to insert link here"
+> Tang S, Zaragoza-Infante L, Fournier L, Xu ZM, Ait Oumelloul M, Hella J,
+> Luisier R, Reither K, Gagneux S, Portevin D, Fellay J.
+> Treatment-associated remodeling of gene expression, splicing, and
+> polyadenylation in tuberculosis. *medRxiv* 2026.11.26.26368852 (2026).
+> https://doi.org/10.64898/2026.11.26.26368852
 
 ## Licence
 
